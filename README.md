@@ -39,3 +39,6 @@ npm run preview
 ## Declaration
 
 Built independently using official club information and assets from the competition resource kit (`Ruturaj998/ui_pirates`), open-source component primitives (Meta Astryx, React Bits), and design-intelligence guidelines (UI/UX Pro Max), without submitting a pre-built website template. Unverified social handles and form submissions are explicitly labeled as placeholders/demo features.
+
+Name:- Jaykishan Das
+Roll:- 24CSE061
